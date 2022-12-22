@@ -1,0 +1,1 @@
+Here is a simple wiki regarding how to use Typing-Test-C
